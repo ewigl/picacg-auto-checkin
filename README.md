@@ -4,35 +4,30 @@
 
 [![PicACG-Auto-Checkin](https://github.com/ewigl/picacg-auto-checkin/actions/workflows/Checkin.yml/badge.svg)](https://github.com/ewigl/picacg-auto-checkin/actions/workflows/Checkin.yml)
 
-### 仓库变量
-
-- **ACCOUNTS**：账户信息，**多个**账户配置示例如下。推荐使用 [JSON 格式化工具](https://jsoneditoronline.org/) 进行编辑以避免格式出错。
-
-  ```json
-  [
-    {
-      "name": "这里填写账户备注",
-      "email": "这里填写邮箱",
-      "passwd": "这里填写密码"
-    },
-    {
-      "name": "这里填写账户备注",
-      "email": "这里填写邮箱",
-      "passwd": "这里填写密码"
-    }
-  ]
-  ```
-
-- **TELEGRAM_TOKEN**: （可选）Telegram 通知的 Bot Token。
-- **TELEGRAM_TO**: （可选）Telegram 通知的 Chat ID。
-
 ### 使用方法
 
 1. Fork 此仓库。
 2. 在 fork 后的仓库中启用 Actions。
-3. 配置仓库变量。
+3. 按如下格式配置仓库变量（Actions secrets and variables）。
+   - **ACCOUNTS**：账户信息，多个账户配置示例如下。推荐使用 [JSON 格式化工具](https://jsoneditoronline.org/) 进行编辑以避免格式出错。
 
-详细文档: https://ewigl.github.io/projects/github-actions-tasks/
+     ```json
+     [
+       {
+         "name": "这里填写账户备注",
+         "email": "这里填写邮箱",
+         "passwd": "这里填写密码"
+       },
+       {
+         "name": "这里填写账户备注，只有一个账户可以删除这一条{}记录",
+         "email": "这里填写邮箱，有两个以上账号自行在下方添加新的{}记录。",
+         "passwd": "这里填写密码"
+       }
+     ]
+     ```
+
+   - **TELEGRAM_TOKEN**: （可选）Telegram 通知的 Bot Token。
+   - **TELEGRAM_TO**: （可选）Telegram 通知的 Chat ID。
 
 ### 注意事项
 
