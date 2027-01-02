@@ -3,10 +3,9 @@ name: PicACG-Auto-Checkin
 on:
   workflow_dispatch:
   schedule:
-    # UTC+8, Expect: 07:33 ~ 08:00
-    # - cron: "33 23 * * *"
-    # UTC+8, Expect: 20:34 ~ 21:00
-    - cron: "34 12 * * *"
+    # 每天 21:43
+    - cron: "43 21 * * *"
+      timezone: "Asia/Shanghai"
 
 jobs:
   checkin:
